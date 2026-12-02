@@ -1,0 +1,25 @@
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Home Assistant secrets and runtime data
+secrets.yaml
+**/secrets.yaml
+.storage/
+*.db
+*.db-shm
+*.db-wal
+home-assistant.log*
+*.log
+
+# Backups / local archives
+backups/
+*.tar
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
